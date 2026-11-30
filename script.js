@@ -290,5 +290,4 @@ document.getElementById("anime-modal").addEventListener("click", (event) => {
   }
 });
 
-// START ANISCOPE
 loadAnime();
