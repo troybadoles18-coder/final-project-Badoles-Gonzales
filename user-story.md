@@ -8,7 +8,7 @@ US3: As a user, I want to see anime posters, titles, genres, ratings, and releas
 
 ## Feature: Search, Filter & Details
 
-US1: As a user, I want to search anime by title so that I can quickly find the anime I am looking for.
+US1: As a user, I want to search anime by title so that I can quickly find the anime I am looking for us.
 US2: As an anime fan, I want to filter anime by genre, type, and rating so that I can find titles based on my preferences.
 US3: As a user, I want to view the full details and synopsis of an anime so that I can decide what to watch next.
 

@@ -11,7 +11,7 @@ let watchlist = JSON.parse(localStorage.getItem("aniscope-watchlist") || "[]");
 
 let selectedAnime = null;
 
-// CLEAN ANIME DESCRIPTION
+
 function cleanSynopsis(text) {
   if (!text) return "No description available.";
 
