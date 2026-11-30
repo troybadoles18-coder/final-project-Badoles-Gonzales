@@ -1,40 +1,19 @@
 # User Stories
-<!--
-A user story describes ONE thing a user wants to do, from their point of view.
-Write 3–5 stories using this format:
 
-As a [type of user], I want to [do something] so that [I get this benefit].
+## Feature: Anime Discovery & Catalog 
 
-Tips:
-- Give each story an ID (US1, US2...). You'll use these IDs in acceptance-criteria.md.
-- One action per story. If you see "and" in the middle, split it into two stories.
-- The "so that" part is the reason. If you can't think of one, you may not need that feature.
-- Put your most important story first. That's the one you'll build first.
+US1: As a casual viewer, I want to browse featured anime so that I can discover new titles.
+US2: As an anime fan, I want to view popular and recommended anime so that I can find interesting shows.
+US3: As a user, I want to see anime posters, titles, genres, ratings, and release years so that I can easily explore anime information.
 
-Example:
-US1: As a customer, I want to see today's menu with prices so that I can decide what to order.
+## Feature: Search, Filter & Details
 
-US - User Story
--->
+US1: As a user, I want to search anime by title so that I can quickly find the anime I am looking for.
+US2: As an anime fan, I want to filter anime by genre, type, and rating so that I can find titles based on my preferences.
+US3: As a user, I want to view the full details and synopsis of an anime so that I can decide what to watch next.
 
-### Feature: 
-US1:
+## Feature: Personal Watchlist & User Experience
 
-US2:
-
-US3:
-
-### Feature: 
-US1:
-
-US2:
-
-US3:
-
-### Feature:
-US1:
-
-US2:
-
-US3:
-
+US1: As an anime viewer, I want to add and remove anime from my watchlist so that I can organize the titles I want to watch.
+US2: As a user, I want to mark anime as watched so that I can track my viewing progress.
+US3: As a mobile or desktop user, I want to switch between Dark Mode and Light Mode and use a responsive layout so that I can comfortably browse AniScope on any device.
